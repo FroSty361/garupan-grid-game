@@ -164,4 +164,16 @@ characters_data = [
             "Age Range:15 to 18", "Birth Season:Spring", "Height:>= 160 cm", "Hair Color:Blonde", "Hair Length:Longer",
         ]
     },
+
+    # Jatkosota High School
+
+    {
+        "name": "Mika",
+        "icon_path": "images/characters/Mika_Icon.webp",
+        "character_attributes": [
+            "School:Jatkosota High School", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Commander",
+            "First Appearance:Der Film",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Longer",
+        ]
+    },
 ]
