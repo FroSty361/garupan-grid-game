@@ -176,4 +176,22 @@ characters_data = [
             "Age Range:15 to 18", "Birth Season:Autumn", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Longer",
         ]
     },
+    {
+        "name": "Aki",
+        "icon_path": "images/characters/Aki_Icon.webp",
+        "character_attributes": [
+            "School:Jatkosota High School", "Team:None", "Role:Gunner|Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Der Film",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:<= 145 cm", "Hair Color:Blonde", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Mikko",
+        "icon_path": "images/characters/Mikko_Icon.webp",
+        "character_attributes": [
+            "School:Jatkosota High School", "Team:None", "Role:Driver", "School Team Senshado Role:Team Member",
+            "First Appearance:Der Film",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:<= 145 cm", "Hair Color:Brown|Red", "Hair Length:Shorter",
+        ]
+    },
 ]
