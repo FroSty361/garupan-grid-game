@@ -89,7 +89,42 @@ characters_data = [
 
     # Ōarai Girls' Academy - Duck Team
 
-
+    {
+        "name": "Noriko Isobe",
+        "icon_path": "images/characters/Noriko_Isobe_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Duck Team", "Role:Tank Commander|Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:<= 145 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Taeko Kondou",
+        "icon_path": "images/characters/Taeko_Kondou_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Duck Team", "Role:Radio Operator", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Shinobu Kawanishi",
+        "icon_path": "images/characters/Shinobu_Kawanishi_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Duck Team", "Role:Driver", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Akebi Sasaki",
+        "icon_path": "images/characters/Akebi_Sasaki_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Duck Team", "Role:Gunner", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:>= 160 cm", "Hair Color:Blonde", "Hair Length:Longer",
+        ]
+    },
 
     # Ōarai Girls' Academy - Hippo Team
 
