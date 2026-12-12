@@ -128,7 +128,42 @@ characters_data = [
 
     # Ōarai Girls' Academy - Hippo Team
 
-
+    {
+        "name": "Riko Matsumoto|Erwin",
+        "icon_path": "images/characters/Erwin_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Hippo Team", "Role:Tank Commander|Radio Operator", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:> 145 cm and < 160 cm", "Hair Color:Blonde", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Takako Suzuki|Caesar",
+        "icon_path": "images/characters/Caesar_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Hippo Team", "Role:Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Kiyomi Sugiyama|Saemonza",
+        "icon_path": "images/characters/Saemonza_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Hippo Team", "Role:Gunner", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Red|Brown", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Takeko Nogami|Oryou",
+        "icon_path": "images/characters/Oryou_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Hippo Team", "Role:Driver", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Red|Brown", "Hair Length:Longer",
+        ]
+    },
 
     # Ōarai Girls' Academy - Rabbit Team
 
