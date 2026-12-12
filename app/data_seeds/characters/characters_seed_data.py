@@ -161,13 +161,66 @@ characters_data = [
         "character_attributes": [
             "School:Pravda Girls High School", "Team:Hippo Team", "Role:Driver", "School Team Senshado Role:Team Member",
             "First Appearance:Main Anime Episodes 1 to 4",
-            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Red|Brown", "Hair Length:Longer",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Black", "Hair Length:Shorter",
         ]
     },
 
     # Ōarai Girls' Academy - Rabbit Team
 
-
+    {
+        "name": "Azusa Sawa",
+        "icon_path": "images/characters/Azusa_Sawa_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Rabbit Team", "Role:Tank Commander", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:> 145 cm and < 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Ayumi Yamagou",
+        "icon_path": "images/characters/Ayumi_Yamagou_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Rabbit Team", "Role:Gunner|Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:>= 160 cm", "Hair Color:Black", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Aya Oono",
+        "icon_path": "images/characters/Aya_Oono_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Rabbit Team", "Role:Gunner", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:> 145 cm and < 160 cm", "Hair Color:Blonde", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Yuuki Utsugi",
+        "icon_path": "images/characters/Yuuki_Utsugi_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Rabbit Team", "Role:Radio Operator", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:<= 145 cm", "Hair Color:Black", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Karina Sakaguchi",
+        "icon_path": "images/characters/Karina_Sakaguchi_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Rabbit Team", "Role:Driver", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:<= 145 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Saki Maruyama",
+        "icon_path": "images/characters/Saki_Maruyama_Icon.webp",
+        "character_attributes": [
+            "School:Pravda Girls High School", "Team:Rabbit Team", "Role:Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
 
     # Ōarai Girls' Academy - Mallard Team
 
