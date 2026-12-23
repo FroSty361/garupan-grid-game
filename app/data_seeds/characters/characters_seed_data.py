@@ -224,7 +224,33 @@ characters_data = [
 
     # Ōarai Girls' Academy - Mallard Team
 
-
+    {
+        "name": "Midoriko Sono|Sodoko",
+        "icon_path": "images/characters/Midoriko_Sono_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Mallard Team", "Role:Tank Commander|Gunner|Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:<= 145 cm", "Hair Color:Black", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Moyoko Gotou|Goyomo",
+        "icon_path": "images/characters/Moyoko_Gotou_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Mallard Team", "Role:Driver|Gunner", "School Team Senshado Role:Team Member",
+            "First Appearance:OVA",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:<= 145 cm", "Hair Color:Black", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Nozomi Konparu|Pazomi",
+        "icon_path": "images/characters/Nozomi_Konparu_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Mallard Team", "Role:Driver|Gunner", "School Team Senshado Role:Team Member",
+            "First Appearance:OVA",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:<= 145 cm", "Hair Color:Black", "Hair Length:Shorter",
+        ]
+    },
 
     # Ōarai Girls' Academy - Anteater Team
 
