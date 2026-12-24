@@ -84,9 +84,11 @@ character_attributes_data = [
 
     ("Hair Color", "Black"),
     ("Hair Color", "White"),
+    ("Hair Color", "Grey"),
     ("Hair Color", "Brown"),
     ("Hair Color", "Blonde"),
     ("Hair Color", "Red"),
+    ("Hair Color", "Pink"),
     ("Hair Color", "Green"),
 
     # Hair Length

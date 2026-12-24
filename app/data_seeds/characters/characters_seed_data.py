@@ -254,7 +254,33 @@ characters_data = [
 
     # Ōarai Girls' Academy - Anteater Team
 
-
+    {
+        "name": "Mai Nekota|Nekonya",
+        "icon_path": "images/characters/Mai_Nekota_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Anteater Team", "Role:Tank Commander|Radio Operator", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 7 to 12",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:>= 160 cm", "Hair Color:Blonde", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Aoi Hiyoshi|Piyotan",
+        "icon_path": "images/characters/Aoi_Hiyoshi_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Anteater Team", "Role:Gunner|Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 7 to 12",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:>= 160 cm", "Hair Color:Grey", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Taki Momose|Momoga",
+        "icon_path": "images/characters/Taki_Momose_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Anteater Team", "Role:Driver", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 7 to 12",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:> 145 cm and < 160 cm", "Hair Color:Red|Pink", "Hair Length:Longer",
+        ]
+    },
 
     # Ōarai Girls' Academy - Leopon Team
 
