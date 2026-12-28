@@ -284,7 +284,42 @@ characters_data = [
 
     # Ōarai Girls' Academy - Leopon Team
 
-
+    {
+        "name": "Rera Nakajima",
+        "icon_path": "images/characters/Rera_Nakajima_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Leopon Team", "Role:Tank Commander|Radio Operator", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:> 145 cm and < 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Keiko Hoshino",
+        "icon_path": "images/characters/Keiko_Hoshino_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Leopon Team", "Role:Gunner", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:>= 160 cm", "Hair Color:Black", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Maria Suzuki",
+        "icon_path": "images/characters/Maria_Suzuki_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Leopon Team", "Role:Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:>= 160 cm", "Hair Color:Black", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Mūton Tsuchiya|Muuton Tsuchiya",
+        "icon_path": "images/characters/Muuton_Tsuchiya_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Leopon Team", "Role:Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:> 145 cm and < 160 cm", "Hair Color:Brown|Red", "Hair Length:Shorter",
+        ]
+    },
 
     # Ōarai Girls' Academy - Shark Team
 
