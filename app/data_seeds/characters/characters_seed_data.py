@@ -323,6 +323,51 @@ characters_data = [
 
     # Ōarai Girls' Academy - Shark Team
 
+    {
+        "name": "Ogin|Tornado",
+        "icon_path": "images/characters/Ogin_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Shark Team", "Role:Tank Commander", "School Team Senshado Role:Team Member",
+            "First Appearance:Das Finale Part 1",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:>= 160 cm", "Hair Color:Black", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Murakami|Sargasso",
+        "icon_path": "images/characters/Murakami_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Shark Team", "Role:Gunner|Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Das Finale Part 1",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Cutlass|Raw Whitebait Rice Bowl",
+        "icon_path": "images/characters/Cutlass_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Shark Team", "Role:Gunner|Loader", "School Team Senshado Role:Team Member",
+            "First Appearance:Das Finale Part 1",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:> 145 cm and < 160 cm", "Hair Color:Blonde", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Flint|Great Waves",
+        "icon_path": "images/characters/Flint_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Shark Team", "Role:Driver|Radio Operator", "School Team Senshado Role:Team Member",
+            "First Appearance:Das Finale Part 1",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:>= 160 cm", "Hair Color:Grey", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Rum|Explosive Cyclone",
+        "icon_path": "images/characters/Rum_Icon.webp",
+        "character_attributes": [
+            "School:Ōarai Girls' Academy", "Team:Shark Team", "Role:Driver", "School Team Senshado Role:Team Member",
+            "First Appearance:Das Finale Part 1",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:> 145 cm and < 160 cm", "Hair Color:Red", "Hair Length:Shorter",
+        ]
+    },
 
     # St. Gloriana Girls College
 
