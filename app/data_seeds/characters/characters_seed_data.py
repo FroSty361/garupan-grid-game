@@ -74,7 +74,7 @@ characters_data = [
         "character_attributes": [
             "School:Ōarai Girls' Academy", "Team:Turtle Team", "Role:Loader", "School Team Senshado Role:Vice-Commander",
             "First Appearance:Main Anime Episodes 1 to 4",
-            "Age Range:15 to 18", "Birth Season:Spring", ">= 160 cm", "Hair Color:Black", "Hair Length:Shorter",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:>= 160 cm", "Hair Color:Black", "Hair Length:Shorter",
         ]
     },
     {
@@ -83,7 +83,7 @@ characters_data = [
         "character_attributes": [
             "School:Ōarai Girls' Academy", "Team:Turtle Team", "Role:Driver", "School Team Senshado Role:Team Member",
             "First Appearance:Main Anime Episodes 1 to 4",
-            "Age Range:15 to 18", "Birth Season:Autumn", "> 145 cm and < 160 cm", "Hair Color:Brown", "Hair Length:Longer",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Brown", "Hair Length:Longer",
         ]
     },
 
