@@ -425,15 +425,6 @@ characters_data = [
             "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Pink|Red", "Hair Length:Shorter",
         ]
     },
-    {
-        "name": "Rosehip",
-        "icon_path": "images/characters/Rosehip_Icon.webp",
-        "character_attributes": [
-            "School:St. Gloriana Girls College", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Team Member",
-            "First Appearance:Der Film",
-            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Pink|Red", "Hair Length:Shorter",
-        ]
-    },
 
 
     # Saunders University High School
