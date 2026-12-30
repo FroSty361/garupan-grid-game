@@ -371,6 +371,69 @@ characters_data = [
 
     # St. Gloriana Girls College
 
+    {
+        "name": "Darjeeling",
+        "icon_path": "images/characters/Darjeeling_Icon.webp",
+        "character_attributes": [
+            "School:St. Gloriana Girls College", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Commander",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:> 145 cm and < 160 cm", "Hair Color:Blonde", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Orange Pekoe",
+        "icon_path": "images/characters/Orange_Pekoe_Icon.webp",
+        "character_attributes": [
+            "School:St. Gloriana Girls College", "Team:None", "Role:Loader", "School Team Senshado Role:Vice-Commander",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:<= 145 cm", "Hair Color:Orange", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Assam",
+        "icon_path": "images/characters/Assam_Icon.webp",
+        "character_attributes": [
+            "School:St. Gloriana Girls College", "Team:None", "Role:Loader", "School Team Senshado Role:Vice-Commander",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Blonde", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Rukuriri",
+        "icon_path": "images/characters/Rukuriri_Icon.webp",
+        "character_attributes": [
+            "School:St. Gloriana Girls College", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Nilgiri",
+        "icon_path": "images/characters/Nilgiri_Icon.webp",
+        "character_attributes": [
+            "School:St. Gloriana Girls College", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 1 to 4",
+            "Age Range:15 to 18", "Birth Season:Unknown", "Height:> 145 cm and < 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Rosehip",
+        "icon_path": "images/characters/Rosehip_Icon.webp",
+        "character_attributes": [
+            "School:St. Gloriana Girls College", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Team Member",
+            "First Appearance:Der Film",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Pink|Red", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Rosehip",
+        "icon_path": "images/characters/Rosehip_Icon.webp",
+        "character_attributes": [
+            "School:St. Gloriana Girls College", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Team Member",
+            "First Appearance:Der Film",
+            "Age Range:15 to 18", "Birth Season:Autumn", "Height:> 145 cm and < 160 cm", "Hair Color:Pink|Red", "Hair Length:Shorter",
+        ]
+    },
 
 
     # Saunders University High School

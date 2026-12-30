@@ -73,6 +73,7 @@ character_attributes_data = [
     ("Birth Season", "Summer"),
     ("Birth Season", "Autumn"),
     ("Birth Season", "Winter"),
+    ("Birth Season", "Unknown"),
 
     # Height
 
@@ -88,6 +89,7 @@ character_attributes_data = [
     ("Hair Color", "Brown"),
     ("Hair Color", "Blonde"),
     ("Hair Color", "Red"),
+    ("Hair Color", "Orange"),
     ("Hair Color", "Pink"),
     ("Hair Color", "Green"),
 
