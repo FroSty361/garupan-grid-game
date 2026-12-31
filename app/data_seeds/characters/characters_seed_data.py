@@ -429,7 +429,42 @@ characters_data = [
 
     # Saunders University High School
 
-
+    {
+        "name": "Kay",
+        "icon_path": "images/characters/Kay_Icon.webp",
+        "character_attributes": [
+            "School:Saunders University High School", "Team:None", "Role:Tank Commander", "School Team Senshado Role:Commander",
+            "First Appearance:Main Anime Episodes 5 to 6",
+            "Age Range:15 to 18", "Birth Season:Winter", "Height:> 145 cm and < 160 cm", "Hair Color:Blonde", "Hair Length:Longer",
+        ]
+    },
+    {
+        "name": "Alisa",
+        "icon_path": "images/characters/Alisa_Icon.webp",
+        "character_attributes": [
+            "School:Saunders University High School", "Team:None", "Role:Tank Commander|Radio Operator", "School Team Senshado Role:Vice-Commander",
+            "First Appearance:Main Anime Episodes 5 to 6",
+            "Age Range:15 to 18", "Birth Season:Summer", "Height:> 145 cm and < 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Naomi",
+        "icon_path": "images/characters/Naomi_Icon.webp",
+        "character_attributes": [
+            "School:Saunders University High School", "Team:None", "Role:Gunner", "School Team Senshado Role:Vice-Commander",
+            "First Appearance:Main Anime Episodes 5 to 6",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:>= 160 cm", "Hair Color:Brown", "Hair Length:Shorter",
+        ]
+    },
+    {
+        "name": "Helmet-chan",
+        "icon_path": "images/characters/Helmet_Chan_Icon.webp",
+        "character_attributes": [
+            "School:Saunders University High School", "Team:None", "Role:Loader|Driver", "School Team Senshado Role:Team Member",
+            "First Appearance:Main Anime Episodes 5 to 6",
+            "Age Range:15 to 18", "Birth Season:Spring", "Height:> 145 cm and < 160 cm", "Hair Color:Red|Brown", "Hair Length:Shorter",
+        ]
+    },
 
     # Anzio High School
 
