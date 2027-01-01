@@ -1,8 +1,8 @@
 from sqlalchemy import select
 from app import create_app
-from models.models import db, Base, Character, CharacterAttribute
-from characters_seed_attribute_data import character_attributes_data
-from characters_seed_data import characters_data
+from app.models.matching_game_models import db, Base, Character, CharacterAttribute
+from .characters_seed_attribute_data import character_attributes_data
+from .characters_seed_data import characters_data
 
 def seed_characters_database():
     app = create_app()
@@ -12,49 +12,60 @@ def seed_characters_database():
 
         character_attributes = {}
 
+        for attribute in db.session.scalars(select(CharacterAttribute)).all():
+            character_attributes[f"{attribute.category_name}:{attribute.value}"] = attribute
+
         for category_name, value in character_attributes_data:
+            category_name = category_name.strip()
+            value = value.strip()
+
             lookup_key = f"{category_name}:{value}"
 
-            if lookup_key in character_attributes:
-                continue
-
-            character_attribute_statement = select(CharacterAttribute).where(CharacterAttribute.category_name == category_name, CharacterAttribute.value == value)
-            character_attribute = db.session.scalars(character_attribute_statement).first()
-
-            if not character_attribute: # If It Does Not Exist Yet
+            if lookup_key not in character_attributes:
                 attribute = CharacterAttribute(category_name=category_name, value=value)
                 character_attributes[lookup_key] = attribute
 
                 db.session.add(attribute)
-            else:
-                character_attributes[lookup_key] = character_attribute
 
         db.session.commit()
 
+        characters_by_name = {}
+
+        for character in db.session.scalars(select(Character)).all():
+            characters_by_name[character.name] = character
+
         for character_data in characters_data:
-            character_statement = select(Character).where(Character.name == character_data["name"])
-            character = db.session.scalars(character_statement).first()
+            name = character_data["name"].strip()
 
-            if not character: # If It Does Not Exist Yet
-                new_character = Character(name=character_data["name"], icon_url=character_data["icon_url"])
+            icon_url = character_data["icon_path"].strip()
+            icon_url_index = icon_url.rfind("/")
+            icon_url = icon_url[icon_url_index + 1:]
 
-                for attribute in character_data["character_attributes"]:
-                    category_name, values = attribute.split(":", 1)
+            resolved_attributes = []
 
-                    for value in values.split("|"):
-                        lookup_key = f"{category_name}:{value}"
+            for attribute_str in character_data["character_attributes"]:
+                category_name, values = attribute_str.split(":", 1)
+                category_name = category_name.strip()
 
-                        if lookup_key in character_attributes:
-                            new_character.attributes.append(character_attributes[lookup_key])
-                        else:
-                            print(f"No Attribute Found For{lookup_key}")
+                for value in values.split("|"):
+                    lookup_key = f"{category_name}:{value.strip()}"
+
+                    if lookup_key in character_attributes:
+                        resolved_attributes.append(character_attributes[lookup_key])
+                    else:
+                        print(f"No Attribute Found For Key {lookup_key}")
+
+            if name not in characters_by_name:
+                new_character = Character(name=name, icon_url=icon_url, attributes=resolved_attributes)
 
                 db.session.add(new_character)
-            else:
-                # If Data Updated
 
-                for character_attribute_key in character_attributes_data:
-                    pass
+                characters_by_name[name] = new_character
+            else:
+                existing_character = characters_by_name[name]
+
+                existing_character.icon_url = icon_url
+                existing_character.attributes = resolved_attributes
 
         db.session.commit()
 
