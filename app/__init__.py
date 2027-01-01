@@ -1,6 +1,6 @@
 import os
 from flask import Flask
-from models.matching_game_models import db
+from .models.matching_game_models import db
 from dotenv import load_dotenv
 
 def create_app():
@@ -17,7 +17,7 @@ def create_app():
 
     db.init_app(app)
 
-    from game import game
+    from .game import game
     app.register_blueprint(game)
 
     return app

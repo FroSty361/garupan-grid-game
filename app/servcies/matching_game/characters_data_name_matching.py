@@ -1,5 +1,5 @@
 from sqlalchemy import Null
-from data_seeds.characters.characters_seed_data import characters_data
+from app.data_seeds.characters.characters_seed_data import characters_data
 
 character_names = []
 

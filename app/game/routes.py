@@ -1,8 +1,6 @@
 from flask import render_template, request, jsonify
 from . import game
-from sqlalchemy import select
-from models.models import db, Character
-from servcies.ui_utils import character_search
+from app.servcies.matching_game.characters_data_name_matching import character_search
 
 @game.route("/")
 def index():
