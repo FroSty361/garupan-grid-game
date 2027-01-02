@@ -1,5 +1,5 @@
 #game-container {
-    background-color: #464b60;
+    background-color: var(--game-backgorund-color);
 
     display: flex;
     flex-direction: column;
@@ -9,7 +9,7 @@
 }
 
 #game-head {
-    background-color: #1d2539;
+    background-color: var(--header-backgorund-color);
 
     width: 100%;
 }
@@ -86,7 +86,7 @@
 }
 
 .hint-grid {
-    color: white;
+    color: var(--game-text-color);
 
     display: flex;
     flex-direction: column;
@@ -115,11 +115,11 @@
 }
 
 .hint-box {
-    background-color: #323954;
+    background-color: var(--background-color);
 }
 
 .guess-box {
-    background-color: #1d2539;
+    background-color: var(--header-backgorund-color);
 
     display: flex;
     flex-direction: column;
@@ -151,7 +151,7 @@
 }
 
 #guess-area {
-    background-color: rgb(31 35 55 / 0.64);
+    background-color: #1F2337A3;
 
     position: fixed;
 
@@ -172,7 +172,7 @@
 }
 
 #guess-area-input {
-    background-color: #1d2539;
+    background-color: var(--header-backgorund-color);
     color: white;
 
     display: flex;
@@ -193,7 +193,7 @@
 }
 
 #guess-area-title {
-    color: white;
+    color: var(--game-text-color);
 
     margin: 1%;
 }
@@ -203,25 +203,61 @@
 }
 
 #character-guess-names {
-    background-color: #323954;
+    background-color: var(--background-color);
 
     display: flex;
     flex-direction: column;
 
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
+
+    padding: 10px 0;
 
     border-radius: 8px;
 
-    overflow-y: scroll;
+    gap: 8px;
+
+    overflow-y: auto;
 }
 
 .character-guess-name {
-    background-color: #464b60;
-    color: black;
+    background-color: var(--game-backgorund-color);
+    color: var(--text-color);
 
     display: flex;
     flex-direction: row;
 
+    align-items: center;
+
+    width: 280px;
+    height: 40px;
+
+    flex-shrink: 0;
+    box-sizing: border-box;
+
+    padding: 8px 8px 8px 4px;
+
     border-radius: 6px;
+}
+
+.character-guess-name p {
+  margin: 0;
+  flex-grow: 1;
+
+  white-space: nowrap;
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  padding-right: 8px;
+}
+
+.character-guess-name-button {
+    background-color: #585d75;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    flex-shrink: 0;
 }
